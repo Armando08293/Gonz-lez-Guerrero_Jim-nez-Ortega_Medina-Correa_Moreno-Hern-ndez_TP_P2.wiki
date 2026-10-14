@@ -13,5 +13,5 @@ usuarios asignados.
 * Usuario del gimnasio: Persona registrada que sigue una rutina personalizada.
 
 ## Objetivo del sistema
-*Registro y consulta de usuarios,enrenadores y rutinas
+* Registro y consulta de usuarios,enrenadores y rutinas
 * Asignacion personalizada de rutinas
